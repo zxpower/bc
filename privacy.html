@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Privacy Policy — Ballistic Calculator</title>
+<style>
+  :root {
+    --bg: #0e1116;
+    --card: #171c24;
+    --accent: #4ea1ff;
+    --accent2: #38d39f;
+    --text: #e6edf3;
+    --muted: #8b98a5;
+    --border: #262d38;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 20px;
+    gap: 20px;
+  }
+  html { overflow-x: clip; -webkit-text-size-adjust: 100%; }
+  .card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    padding: 28px;
+    width: 100%;
+    max-width: 760px;
+    box-shadow: 0 8px 30px rgba(0,0,0,.4);
+  }
+  h1 { font-size: 22px; margin: 0 0 4px; }
+  .sub { color: var(--muted); font-size: 13px; margin-bottom: 22px; }
+  h2 { font-size: 15px; text-transform: uppercase; letter-spacing: .05em;
+       color: var(--accent); margin: 26px 0 6px; font-weight: 700; }
+  p, li { font-size: 14px; line-height: 1.6; color: var(--text); }
+  li { margin-bottom: 6px; }
+  a { color: var(--accent); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  code {
+    background: #0e1116; border: 1px solid var(--border); border-radius: 6px;
+    padding: 1px 6px; font-size: 13px;
+  }
+  .back { align-self: flex-start; max-width: 760px; width: 100%; font-size: 14px; }
+  footer { max-width: 760px; width: 100%; text-align: center; color: var(--muted); font-size: 13px; }
+  footer a { color: var(--accent); }
+  @media (max-width: 600px) {
+    body { padding: 12px; }
+    .card { padding: 18px; }
+  }
+</style>
+</head>
+<body>
+
+<a class="back" href="index.html">← Back to the calculator</a>
+
+<div class="card">
+  <h1>Privacy Policy</h1>
+  <div class="sub">Ballistic Calculator · Last updated: 23 December 2026</div>
+
+  <h2>The short version</h2>
+  <p>This calculator runs entirely in your browser. It does not collect, store,
+  or transmit any personal data to us or to anyone else. There are no accounts,
+  no cookies, no analytics and no tracking.</p>
+
+  <h2>Data stored on your device</h2>
+  <p>To be useful, the app remembers some things <em>locally, in your browser
+  only</em>, using <code>localStorage</code>:</p>
+  <ul>
+    <li>saved gear profiles (rifles, optics, ammo loads) you create, under the
+        key <code>bc-gear-v1</code>;</li>
+    <li>your form inputs and unit preferences, autosaved between visits;</li>
+    <li>which tab you last had open.</li>
+  </ul>
+  <p>This data never leaves your device unless you explicitly use
+  <em>Export to file</em> (which downloads a JSON file to your device) or
+  <em>Import from file</em> (which reads a file you choose). Clearing your
+  browser's site data deletes everything the app has stored.</p>
+
+  <h2>Cookies and tracking</h2>
+  <p>The app sets no cookies, loads no third-party scripts, and includes no
+  analytics, advertising or fingerprinting code of any kind.</p>
+
+  <h2>Server logs</h2>
+  <p>Like virtually every website, the server that delivers the page may record
+  standard access-log entries (for example: timestamp, IP address, requested
+  URL, browser user agent) for operational and security purposes. These logs
+  are not used to identify you and are not shared with third parties. The
+  calculator itself sends no data to the server — the page is a static file.</p>
+
+  <h2>Third-party links</h2>
+  <p>The page links to the project's
+  <a href="https://github.com/zxpower/bc" target="_blank" rel="noopener">source
+  code on GitHub</a> and to the author's site. Visiting those sites is governed
+  by their own privacy policies, which are outside our control.</p>
+
+  <h2>Children</h2>
+  <p>The app collects no personal data from anyone, including children.</p>
+
+  <h2>Changes to this policy</h2>
+  <p>If this policy changes, the updated version will be published on this page
+  with a new "last updated" date.</p>
+
+  <h2>Contact</h2>
+  <p>Questions about this policy or the app? Open an issue on the
+  <a href="https://github.com/zxpower/bc" target="_blank" rel="noopener">project
+  page on GitHub</a> or reach the author via
+  <a href="https://estivador.io" target="_blank" rel="noopener">estivador.io</a>.</p>
+</div>
+
+<footer>
+  MIT Licensed · Made by
+  <a href="https://estivador.io" target="_blank" rel="noopener">Reinholds Zviedris</a>
+  · <a href="index.html">Ballistic Calculator</a>
+</footer>
+
+</body>
+</html>

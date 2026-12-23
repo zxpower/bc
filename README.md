@@ -175,6 +175,13 @@ docker run -p 8080:80 ballistic-calculator
 
 Then open http://localhost:8080
 
+## Privacy policy
+
+`privacy.html` is a standalone static page (linked from the calculator's
+footer) documenting that the app stores everything locally in the browser and
+sets no cookies or trackers. It is served at `/privacy.html` and ships in the
+Docker image alongside `index.html`.
+
 ## License
 
 MIT © [Reinholds Zviedris](https://estivador.io)
